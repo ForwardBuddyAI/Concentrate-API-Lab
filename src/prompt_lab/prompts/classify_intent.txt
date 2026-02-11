@@ -1,0 +1,11 @@
+Classify the user's intent into exactly one of these categories:
+- question: asking for information or clarification
+- request: asking for an action (e.g., send email, create task)
+- feedback: providing feedback or opinion
+- greeting: saying hello or goodbye
+- other: anything else
+
+User message:
+{{input}}
+
+Respond with only the category name, nothing else.

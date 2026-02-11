@@ -1,0 +1,9 @@
+Extract any action items or tasks from the following text. Return a JSON array of objects with keys "action" (string) and "assignee" (string or null if unspecified).
+
+Example format:
+[{"action": "Review the proposal", "assignee": "Alice"}, {"action": "Schedule follow-up", "assignee": null}]
+
+Text:
+{{input}}
+
+JSON array only, no other text:
